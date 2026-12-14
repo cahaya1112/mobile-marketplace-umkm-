@@ -297,3 +297,5 @@ flutter run --dart-define=API_BASE_URL=http://10.0.2.2:8000/api
 # HP fisik
 flutter run --dart-define=API_BASE_URL=http://<IP-LAN>:8000/api
 ```
+#   m o b i l e - m a r k e t p l a c e - u m k m -  
+ 
